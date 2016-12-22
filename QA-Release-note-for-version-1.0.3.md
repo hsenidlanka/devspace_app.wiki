@@ -182,7 +182,8 @@ All the methods in the following service classes should be tested.
 	* Shopping cart repository
 	* Delivery repository methods
 	* Feedback and ratings 
-### Fixed Issues	
+### Fixed Issues
+### GIT Location	
 	----------------------
 ### Limitation/ known issues
 	* Web selfcare
