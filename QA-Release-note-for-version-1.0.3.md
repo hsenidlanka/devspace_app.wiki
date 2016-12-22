@@ -181,12 +181,13 @@ All the methods in the following service classes should be tested.
 * **Core Logic**
 	* Shopping cart repository
 	* Delivery repository methods
-	* Feedback and ratings 
+	* Feedback and ratings
+ 
 ### Fixed Issues
 
-	----------------------
+----------------------
 ### Limitation/ known issues
 		* Web selfcare
 			* In Menu Category Images won’t load unless you logged into admin.
 ### Notes
-	
+----------------------
