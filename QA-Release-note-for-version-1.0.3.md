@@ -5,11 +5,11 @@
 ### GIT Location
 	
 Branch : master
-Tag : 1.0.2
+Tag : 1.0.3
 
 To clone the project and checkout the tag, use the following commands
 `$ git clone https://github.com/hsenidlanka/devspace_app.git`
-`$ git checkout 1.0.2`
+`$ git checkout 1.0.3`
 
 ### How to Apply The Patch	
 * 
@@ -140,4 +140,52 @@ To clone the project and checkout the tag, use the following commands
 			* Add products to cart.
 			* Retrieve cart count for registered users and guest users.
 
+### Areas to be tested
+* **Web Selfcare**
+	* User account creation
+	* Log in
+	* Update user
+	* Contact us form
+	* Menu (Including Cart operations)
+	* Add to cart
+	* Remove from cart
+	* Items cost generation
+	* Item customization
+
+* **CAS**
+	* Integration with different themes
+	* Integration with other modules
+	* Login credential checking through database
+
+* **Admin**
+	* Item management
+	* Package management
+	* Category Management
+	* User Management
+	* Login through CAS
+
+* **Core-server**
+	All the methods in the following service classes should be tested.
+	* Customer service
+	* Item service
+	* Feedback service
+	*Packages service
+	* Guest service
+	* Coupon service
+	* Category service
+	* Sub-category service
+	* Contact service
+	* Payment service
+	* Delivery service
+
+* **Core Logic**
+	* Shopping cart repository
+	* Delivery repository methods
+	* Feedback and ratings 
+### Fixed Issues	
+----------------------
+### Limitation/ known issues
+	* Web selfcare
+		* In Menu Category Images won’t load unless you logged into admin.
+### Notes
 	
