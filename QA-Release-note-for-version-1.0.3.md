@@ -183,10 +183,10 @@ All the methods in the following service classes should be tested.
 	* Delivery repository methods
 	* Feedback and ratings 
 ### Fixed Issues
-### GIT Location	
+
 	----------------------
 ### Limitation/ known issues
-	* Web selfcare
-		* In Menu Category Images won’t load unless you logged into admin.
+		* Web selfcare
+			* In Menu Category Images won’t load unless you logged into admin.
 ### Notes
 	
