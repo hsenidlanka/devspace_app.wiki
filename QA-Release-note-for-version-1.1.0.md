@@ -15,7 +15,7 @@ $ `git checkout 1.1.0`
 
 ## How to Apply The Patch	
 
-* First go to **/devspace_app/modules/database/** import **initialize_tables.sql** and **contact_us.sql** into your database server.
+* First go to **/devspace_app/modules/database/** import **pizza-shefu_create-tables.sql**,  **initialize_tables.sql** and **contact_us.sql** into your database server.
 * Then go to using terminal **/devspace_app/modules/parent/** run `mvn clean install`
 * After that put Individual war files in **/devspace_app/modules/** into tomcat server's **$CATALINA_HOME/webapps/** folder.
 * After that you need to start the **core server.**
