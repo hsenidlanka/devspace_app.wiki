@@ -1,0 +1,1 @@
+Copyright © 1997 - 2017 hSenid Software International. All Rights Reserved.
