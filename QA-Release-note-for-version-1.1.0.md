@@ -3,8 +3,9 @@
 # PizzaShefu QA Release Note
 ## GIT Location
 	
-Branch : master
-Tag : 1.1.0
+Branch : **master**
+
+Tag : **1.1.0**
 
 To clone the project and checkout the tag, use the following commands
 	
@@ -17,7 +18,9 @@ $ `git checkout 1.1.0`
 * First goto Multi-module project folder then to /devspace_app/modules/database/ import initialize_tables.sql and contact_us.sql
 * Then go to using termina /devspace_app/modules/parent/ run mvn clean install 
 * After that put Individual war files in /devspace_app/modules/… into CATALINA_HOME/webapps folder.
+
 ## Modules Affected
+
 * Admin
     * Category Management
     * User Management
@@ -25,33 +28,34 @@ $ `git checkout 1.1.0`
     * Item Management
     * Package Management
 
-CAS
-
-
-Core-server
-Customer service
-Payment service
+* CAS
+    * ---
+* Core-server
+    * Customer service
+    * Payment service
 	
-Core-logic
-Shopping cart repository
-Feedback repository
-Selfcare
-Registration
-Login
-Profile 
-Module Dependencies
-Web Selfcare
-Core Server
-Admin
-CAS
-Admin
-	      a. Core Logic
-	      b. CAS
-Core Server
-Core Logic
+* Core-logic
+    * Shopping cart repository
+    * Feedback repository
 
-## Enhancements
-Web Selfcare
+* Selfcare
+    * Registration
+    * Login
+    * Profile 
+
+## Module Dependencies
+* Web Selfcare
+    * Core Server
+    * Admin
+    * CAS
+* Admin
+    * Core Logic
+    * CAS
+* Core Server
+    * Core Logic
+
+## Enhancements/Features
+* Web Selfcare
 User account creation
 Log in
 Email Verification
@@ -63,10 +67,10 @@ Add to cart
 Remove from cart
 Items cost generation
 Item customization
-CAS
+* CAS
 Obtained the user attributes to be used in admin module
 
-Admin
+* Admin
 Item management
 Added filters for search item by category and sub-category wise
 Added creator and date for add item
@@ -85,7 +89,7 @@ View user posted comments
 Approve or discard the comments to be shown in self-care
 
 
-Core Server
+* Core Server
 Following services added
 Email service
 Resend customer verification code
@@ -107,7 +111,7 @@ New coupon code generates upon a successful order placement will be send to the 
 
 
 
-Core Logic
+* Core Logic
 Provide feasibility for database related functionalities
 Shopping Cart Repository
 Add new cart and add products into cart
@@ -123,51 +127,50 @@ Select feedbacks for a specific user
 
 
 ## Areas to be tested
-Web Selfcare
-User account creation
-Log in
-Profile 
-Update user
-Contact us form
-Menu (Including Cart operations)
-Add to cart
-Remove from cart
-Items cost generation
-Item customization
+* Web Selfcare
+    * User account creation
+    * Log in
+    * Profile 
+    * Update user
+    * Contact us form
+    * Menu (Including Cart operations)
+        * Add to cart
+        * Remove from cart
+        * Items cost generation
+        * Item customization
+* CAS
+    * Integration with different themes
+    * Integration with other modules
+    * Login credential checking through database
 
-CAS
-Integration with different themes
-Integration with other modules
-Login credential checking through database
+* Admin
+    * Item management
+    * Package management
+    * Category Management
+    * User Management
+    * Notification Management
 
-Admin
-Item management
-Package management
-Category Management
-User Management
-Notification Management
-
-Core-server
-	All the methods in the following service classes should be tested.
-Customer service
-Item service
-Feedback service
-Packages service
-Guest service
-Coupon service
-Category service
+* Core-server
+    * Customer service
+    * Item service
+    * Feedback service
+    * Packages service
+    * Guest service
+    * Coupon service
+    * Category service
 Sub-category service
 Contact service
 Payment service
 Delivery service
 Purchase history service
 
-Core Logic
+* Core Logic
 Shopping cart repository
 Feedback and ratings
 Item repository methods
 Fixed Issues	
-Admin
+
+* Admin
 Item Management
 Fixed bug with exact item search by name
 Added numberformatter for price input fields 
@@ -183,14 +186,12 @@ Fixed the alignment of the quantity spinner
 Fixed the bug had with exact search of package by name
 Re-ordered as recently added package comes first
 
-
-
-Limitation/ known issues
-Web selfcare
-In Menu Category Images won’t load unless you logged into admin.
-Sometimes purchase history searched data gives false pagination 
-Admin
-In notification management section Ratings part is not completed for correct functionality
+## Limitation/ known issues
+* Web selfcare
+    * In Menu Category Images won’t load unless you logged into admin.
+    * Sometimes purchase history searched data gives false pagination. 
+* Admin
+    * In notification management section Ratings part is not completed for correct functionality
 In item view, category and sub-category dropdowns get stuck and get a previous record as a latency is occurring
 Notes
 
