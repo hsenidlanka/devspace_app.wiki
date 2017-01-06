@@ -50,6 +50,7 @@ $ `git checkout 1.1.0`
     * Login
     * Profile
     * Contact us
+    * Menu
 
 ## Module Dependencies
 * Web Selfcare
@@ -77,6 +78,7 @@ $ `git checkout 1.1.0`
         * Remove from cart
         * Items cost generation
         * Item customization
+        * Search menu items by search term together with category
 * CAS
     * Obtained the user attributes to be used in admin module
 
@@ -175,7 +177,8 @@ $ `git checkout 1.1.0`
     * Shopping cart repository
     * Feedback and ratings
     * Item repository methods
-    * Fixed Issues	
+    
+## Fixed Issues	
 
 * Admin
     * Item Management
